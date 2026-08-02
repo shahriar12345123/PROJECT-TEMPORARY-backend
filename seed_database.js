@@ -13,7 +13,7 @@ const SUPABASE_KEY = process.env.VITE_SUPABASE_PUBLISHABLE_KEY || 'sb_publishabl
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 async function seedDatabase() {
-  console.log('🚀 Starting LuxeSphere Supabase Seeding Process...');
+  console.log('🚀 Starting PROJECT-TEMPORARY Supabase Seeding Process...');
 
   try {
     // 1. Seed Alliances

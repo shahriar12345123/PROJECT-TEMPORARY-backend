@@ -1,10 +1,11 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "Backend services and database scripts for LuxeSphere",
+  "description": "Backend services and database scripts for PROJECT-TEMPORARY",
   "main": "seed_database.js",
   "type": "module",
   "scripts": {
+    "start": "node seed_database.js",
     "seed": "node seed_database.js"
   },
   "dependencies": {
